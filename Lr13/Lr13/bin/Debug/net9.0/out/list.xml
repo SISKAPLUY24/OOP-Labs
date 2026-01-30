@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMyFigure xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MyFigure>
+    <Name>A</Name>
+    <Width>1</Width>
+    <Height>2</Height>
+  </MyFigure>
+  <MyFigure>
+    <Name>B</Name>
+    <Width>3</Width>
+    <Height>4</Height>
+  </MyFigure>
+</ArrayOfMyFigure>

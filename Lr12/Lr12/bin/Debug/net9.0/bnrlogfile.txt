@@ -1,0 +1,7 @@
+2025-11-26 19:20:26 | DiskInfo | Информация о диске C:\
+2025-11-26 19:20:26 | DiskInfo | Информация о диске D:\
+2025-11-26 19:20:26 | FileInfo | D:\Labs\2Kurs\ООП\1_ОсновыNET_Массивы_кортежи_строки.docx
+2025-11-26 19:20:26 | DirInfo | D:\Labs\2Kurs\ООП
+2025-11-26 19:20:26 | Error | The file 'D:\Labs\2Kurs\ООП\Lr12\Lr12\bin\Debug\net9.0\BNRInspect\copy_bnrdirinfo.txt' already exists.
+2025-11-26 19:20:26 | Error | Cannot create 'D:\Labs\2Kurs\ООП\Lr12\Lr12\bin\Debug\net9.0\BNRInspect\BNRFiles' because a file or directory with the same name already exists.
+2025-11-26 19:20:26 | Error | The file 'D:\Labs\2Kurs\ООП\Lr12\Lr12\bin\Debug\net9.0\bnrfiles.zip' already exists.

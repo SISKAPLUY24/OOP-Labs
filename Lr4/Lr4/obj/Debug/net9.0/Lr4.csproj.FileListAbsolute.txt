@@ -1,0 +1,14 @@
+D:\Labs\2Kurs\ООП\Lr4\Lr4\bin\Debug\net9.0\Lr4.exe
+D:\Labs\2Kurs\ООП\Lr4\Lr4\bin\Debug\net9.0\Lr4.deps.json
+D:\Labs\2Kurs\ООП\Lr4\Lr4\bin\Debug\net9.0\Lr4.runtimeconfig.json
+D:\Labs\2Kurs\ООП\Lr4\Lr4\bin\Debug\net9.0\Lr4.dll
+D:\Labs\2Kurs\ООП\Lr4\Lr4\bin\Debug\net9.0\Lr4.pdb
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.AssemblyInfoInputs.cache
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.AssemblyInfo.cs
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.csproj.CoreCompileInputs.cache
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.dll
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\refint\Lr4.dll
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.pdb
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\Lr4.genruntimeconfig.cache
+D:\Labs\2Kurs\ООП\Lr4\Lr4\obj\Debug\net9.0\ref\Lr4.dll

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Checkbox xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>chk1</Id>
+  <Checked>true</Checked>
+  <Icon>
+    <Radius>5</Radius>
+  </Icon>
+</Checkbox>

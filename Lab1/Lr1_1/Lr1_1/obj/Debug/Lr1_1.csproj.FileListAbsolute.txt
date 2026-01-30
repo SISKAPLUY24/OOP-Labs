@@ -1,0 +1,8 @@
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\obj\Debug\Lr1_1.csproj.AssemblyReference.cache
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\obj\Debug\Lr1_1.csproj.CoreCompileInputs.cache
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\bin\Debug\Lr1_1.exe.config
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\bin\Debug\Lr1_1.exe
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\bin\Debug\Lr1_1.pdb
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\obj\Debug\Lr1_1.exe
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\obj\Debug\Lr1_1.pdb
+D:\Labs\2Kurs\ООП\Lab1\Lr1_1\Lr1_1\obj\Debug\Lr1_1.exe.config

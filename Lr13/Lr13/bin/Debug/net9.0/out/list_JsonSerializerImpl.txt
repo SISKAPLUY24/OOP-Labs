@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "chk1",
+    "Checked": true,
+    "Icon": {
+      "Radius": 5
+    }
+  },
+  {
+    "Id": "chk2",
+    "Checked": false,
+    "Icon": {
+      "Radius": 2
+    }
+  }
+]

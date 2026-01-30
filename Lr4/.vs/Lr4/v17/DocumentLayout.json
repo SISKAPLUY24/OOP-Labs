@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66EE4D15-B68D-488D-8D8A-992CCF71C53B}|Lr4\\Lr4.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lr4\\lr4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66EE4D15-B68D-488D-8D8A-992CCF71C53B}|Lr4\\Lr4.csproj|solutionrelative:lr4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66EE4D15-B68D-488D-8D8A-992CCF71C53B}|Lr4\\Lr4.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lr4\\lr4\\button.partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66EE4D15-B68D-488D-8D8A-992CCF71C53B}|Lr4\\Lr4.csproj|solutionrelative:lr4\\button.partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Button.Partial.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr4\\Lr4\\Button.Partial.cs",
+              "RelativeDocumentMoniker": "Lr4\\Button.Partial.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr4\\Lr4\\Button.Partial.cs",
+              "RelativeToolTip": "Lr4\\Button.Partial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:42:14.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr4\\Lr4\\Program.cs",
+              "RelativeDocumentMoniker": "Lr4\\Program.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr4\\Lr4\\Program.cs",
+              "RelativeToolTip": "Lr4\\Program.cs",
+              "ViewState": "AgIAAOcDAAAAAAAAAAAkwAsEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T10:05:00.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 90,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

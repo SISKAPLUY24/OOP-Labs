@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc4\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc4\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc1\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc1\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc3\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc3\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc2\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc2\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc4\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc4\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc4\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc4\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc4\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc4\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc3\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc3\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc3\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc3\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lab1\\lr1_1\\lr1_1\\exc3\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05955EA3-12AA-4BF9-B23C-98D919C1B217}|Lr1_1\\Lr1_1.csproj|solutionrelative:lr1_1\\exc3\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc2\\Class2.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc2\\Class2.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc2\\Class2.cs",
+              "RelativeToolTip": "Lr1_1\\Exc2\\Class2.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvx4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:17:53.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc1\\Class2.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc1\\Class2.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc1\\Class2.cs",
+              "RelativeToolTip": "Lr1_1\\Exc1\\Class2.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvzEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:16:16.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc1\\Class1.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc1\\Class1.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc1\\Class1.cs",
+              "RelativeToolTip": "Lr1_1\\Exc1\\Class1.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAUwH0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:49:04.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Exc6.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc6.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc6.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc6.cs",
+              "RelativeToolTip": "Lr1_1\\Exc6.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:27:31.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class4.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc4\\Class4.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class4.cs",
+              "RelativeToolTip": "Lr1_1\\Exc4\\Class4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:20:11.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class3.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc4\\Class3.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class3.cs",
+              "RelativeToolTip": "Lr1_1\\Exc4\\Class3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:17:40.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class2.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc4\\Class2.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class2.cs",
+              "RelativeToolTip": "Lr1_1\\Exc4\\Class2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:16:21.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class1.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc4\\Class1.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc4\\Class1.cs*",
+              "RelativeToolTip": "Lr1_1\\Exc4\\Class1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:15:19.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class4.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc3\\Class4.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class4.cs",
+              "RelativeToolTip": "Lr1_1\\Exc3\\Class4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:13:59.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class3.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc3\\Class3.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class3.cs",
+              "RelativeToolTip": "Lr1_1\\Exc3\\Class3.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:12:07.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class2.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc3\\Class2.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class2.cs",
+              "RelativeToolTip": "Lr1_1\\Exc3\\Class2.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:06:20.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Exc5.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc5.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc5.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc5.cs",
+              "RelativeToolTip": "Lr1_1\\Exc5.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:56:52.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class1.cs",
+              "RelativeDocumentMoniker": "Lr1_1\\Exc3\\Class1.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lab1\\Lr1_1\\Lr1_1\\Exc3\\Class1.cs",
+              "RelativeToolTip": "Lr1_1\\Exc3\\Class1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T22:11:07.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 90,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

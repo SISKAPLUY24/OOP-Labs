@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05DDF05A-E7BA-4B1E-8747-4C7FE598D23C}|Lr13\\Lr13.csproj|d:\\labs\\2kurs\\\u043E\u043E\u043F\\lr13\\lr13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DDF05A-E7BA-4B1E-8747-4C7FE598D23C}|Lr13\\Lr13.csproj|solutionrelative:lr13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr13\\Lr13\\Program.cs",
+              "RelativeDocumentMoniker": "Lr13\\Program.cs",
+              "ToolTip": "D:\\Labs\\2Kurs\\\u041E\u041E\u041F\\Lr13\\Lr13\\Program.cs",
+              "RelativeToolTip": "Lr13\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAqwEwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:09:27.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 90,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

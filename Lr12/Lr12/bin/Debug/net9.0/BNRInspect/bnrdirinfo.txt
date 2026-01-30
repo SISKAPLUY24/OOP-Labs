@@ -1,0 +1,23 @@
+D:\$RECYCLE.BIN
+D:\$WINDOWS.~TMP
+D:\.pnpm-store
+D:\AndroidSDK
+D:\Blend
+D:\Commands.txt
+D:\Config.Msi
+D:\DumpStack.log.tmp
+D:\Games
+D:\Labs
+D:\msdownld.tmp
+D:\PetProjects
+D:\Projects
+D:\Sashka Kakashka
+D:\SQL2022
+D:\SteamLibrary
+D:\System Volume Information
+D:\VB
+D:\VB VMS
+D:\Игры
+D:\Проги
+D:\Фото
+D:\�����

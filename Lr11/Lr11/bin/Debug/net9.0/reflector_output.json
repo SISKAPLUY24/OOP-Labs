@@ -1,0 +1,18 @@
+{
+  "Assembly": "Lr11, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "HasPublicConstructors": true,
+  "Methods": [
+    "get_X",
+    "set_X",
+    "Print",
+    "GetType",
+    "ToString",
+    "Equals",
+    "GetHashCode"
+  ],
+  "Fields": [],
+  "Properties": [
+    "X"
+  ],
+  "Interfaces": []
+}

@@ -1,0 +1,7 @@
+{
+  "Id": "chk1",
+  "Checked": true,
+  "Icon": {
+    "Radius": 5
+  }
+}
